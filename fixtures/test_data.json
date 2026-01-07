@@ -1,0 +1,8 @@
+{
+  "valid_user": "standard_user",
+  "locked_user": "locked_out_user",
+  "password": "secret_sauce",
+  "first_name": "John",
+  "last_name": "Doe",
+  "zip": "12345"
+}
